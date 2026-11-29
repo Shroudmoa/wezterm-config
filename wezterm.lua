@@ -71,12 +71,24 @@ local function load_theme(key)
   colors.compose_cursor = t.tint
   t.colors = colors
   t.frame = {
-    title = { bg_color = t.bar, fg_color = t.muted },
-    inactive_title = { bg_color = t.bar, fg_color = t.muted },
-    border = { bg_color = t.bar, fg_color = t.line },
-    inactive_border = { bg_color = t.bar, fg_color = t.line },
-    button = { bg_color = t.bar, fg_color = t.muted },
-    inactive_button = { bg_color = t.bar, fg_color = t.line },
+    active_titlebar_bg = t.bar,
+    inactive_titlebar_bg = t.bar,
+    active_titlebar_fg = t.muted,
+    inactive_titlebar_fg = t.muted,
+    active_titlebar_border_bottom = t.line,
+    inactive_titlebar_border_bottom = t.line,
+    button_bg = t.bar,
+    button_fg = t.muted,
+    button_hover_bg = t.surface,
+    button_hover_fg = t.accent,
+    border_left_width = '0.5cell',
+    border_right_width = '0.5cell',
+    border_top_height = '0.25cell',
+    border_bottom_height = '0.25cell',
+    border_left_color = t.line,
+    border_right_color = t.line,
+    border_top_color = t.line,
+    border_bottom_color = t.line,
   }
   t.gradient_config = {
     orientation = 'Vertical', colors = t.gradient,
