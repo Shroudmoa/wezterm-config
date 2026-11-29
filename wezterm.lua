@@ -270,7 +270,7 @@ if wezterm.target_triple:find('apple') then
 elseif wezterm.target_triple:find('windows') then
   config.win32_system_backdrop = 'Acrylic'
 else
-  config.wayland_window_background_blur = 24
+  config.wayland_window_background_blur = true
 end
 
 --------------------------------------------------------------------------------
